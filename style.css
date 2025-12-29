@@ -1,0 +1,121 @@
+/* Fuente bonita */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+
+  
+
+  background: url("fondo.png") no-repeat center;
+ background-size: cover;
+background-position: center;
+
+}
+
+
+
+
+
+/* Contenedor principal */
+.pantalla {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  animation: aparecer 0.8s ease;
+}
+
+/* Títulos */
+h1 {
+  margin-top: 0;
+  color: #e91e63;
+  font-weight: 600;
+}
+
+/* Texto contador */
+#contador {
+  font-size: 1.1rem;
+  margin: 15px 0;
+}
+
+/* Botón */
+button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-size: 16px;
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Efecto hover (PC) */
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(233,30,99,0.4);
+}
+
+/* Botón latido cuando está visible */
+#btnAbrir {
+  animation: latido 1.5s infinite;
+}
+
+/* Carta */
+#carta p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Ocultar */
+.oculto {
+  display: none;
+}
+
+/* Animaciones */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes latido {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+/* Responsive extra (pantallas chicas) */
+@media (max-width: 360px) {
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  #contador {
+    font-size: 1rem;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 10px 25px;
+  }
+}
